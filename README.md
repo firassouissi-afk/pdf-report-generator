@@ -24,6 +24,8 @@ python -m pip install -r requirements.txt
 python main.py sample.json report.pdf
 ```
 
+The included `sample.json` is a runnable starting point. The output PDF is written to the path provided as the second argument.
+
 ## How it works
 
 The JSON is validated, rendered into a minimal HTML template, then paragraph text is converted into a PDF with ReportLab.
@@ -31,9 +33,11 @@ The JSON is validated, rendered into a minimal HTML template, then paragraph tex
 ## Project structure
 
 ```text
-main.py
-sample.json
-tests/
+12-pdf-report-generator/
+├── main.py
+├── sample.json
+└── tests/
+    └── test_report.py
 ```
 
 ## Running the tests

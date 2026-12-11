@@ -1,0 +1,7 @@
+{
+  "title": "Project Summary",
+  "sections": [
+    {"heading": "Overview", "body": "A concise example report."},
+    {"heading": "Next steps", "body": "Review the results and plan follow-up work."}
+  ]
+}
